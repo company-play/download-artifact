@@ -1,5 +1,5 @@
 name: 'fast-artifact download'
-description: 'Download build artifacts like actions/download-artifact, fetched in parallel ranges'
+description: 'Download build artifacts like actions/download-artifact v5.0.0, fetched in parallel ranges'
 author: 'Play'
 branding:
   icon: 'download-cloud'
@@ -38,19 +38,9 @@ inputs:
       If github-token is specified, this is the run that artifacts will be downloaded from.'
     required: false
     default: ${{ github.run_id }}
-  skip-decompress:
-    description: 'If true, the downloaded artifact will not be automatically extracted/decompressed.
-      This is useful when you want to handle the artifact as-is without extraction.'
-    required: false
-    default: 'false'
-  digest-mismatch:
-    description: 'The behavior when a downloaded artifact''s digest does not match the expected digest.
-      Options: ignore, info, warn, error. Default is error which will fail the action.'
-    required: false
-    default: 'error'
 outputs:
   download-path:
     description: 'Path of artifact download'
 runs:
-  using: 'node24'
+  using: 'node20'
   main: 'index.js'
