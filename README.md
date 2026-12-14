@@ -5,17 +5,20 @@
   </picture>
 </a>
 
-# download-artifact
+# download-artifact v7
 
-A drop-in replacement for `actions/download-artifact`, several times faster: the same inputs, the same
-outputs, and an ordinary zip that the stock actions, `gh run download` and the browser read.
+A drop-in replacement for `actions/download-artifact@v7`, several times faster: the same inputs, the
+same outputs, and an ordinary zip that the stock actions, `gh run download` and the browser read.
 
 ```diff
-- - uses: actions/download-artifact@v8
-+ - uses: company-play/download-artifact@v1.0.0
+- - uses: actions/download-artifact@v7
++ - uses: company-play/download-artifact@v7
 ```
 
-This repository is a release of [fast-artifact](https://github.com/company-play/fast-artifact): the
+This is v7.0.0, the v7 line: it behaves as `actions/download-artifact@v7.0.0`, the newest stock
+v7 release ([compatibility](https://github.com/company-play/fast-artifact/blob/main/docs/compatibility.md)).
+
+It is a release of [fast-artifact](https://github.com/company-play/fast-artifact): the
 action's definition, the file that starts it, and its binaries for Linux and macOS, x64 and
 arm64. The source, the benchmark and its numbers are there.
 
